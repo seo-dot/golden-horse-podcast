@@ -38,7 +38,8 @@
     "https://golden-horse.ae/services/battery-cable-replacement/",
     "https://golden-horse.ae/services/immobilizer-repair/",
     "https://golden-horse.ae/services/car-electric-seat-repair/",
-    "https://golden-horse.ae/services/car-frame-repair/"
+    "https://golden-horse.ae/services/car-frame-repair/",
+    "https://golden-horse.ae/services/clutch-replacement/"
   ],
   "episodes": [
     {
@@ -1195,6 +1196,27 @@
       "pub_date": "Sat, 28 Nov 2026 15:28:14 +0000",
       "duration_sec": 150,
       "bytes": 2404707
+    },
+    {
+      "file": "2026-11-29-car-clutch-replacement-in-dubai.mp3",
+      "video": "2026-11-29-car-clutch-replacement-in-dubai.mp4",
+      "srt": "2026-11-29-car-clutch-replacement-in-dubai.srt",
+      "title": "Clutch Replacement Chat",
+      "description": "Car Service Podcast: a guest's experience with Car Clutch Replacement at Golden Horse in Dubai: https://golden-horse.ae/services/clutch-replacement/",
+      "youtube_title": "Review of Car Clutch Replacement at Golden Horse Dubai",
+      "youtube_url": "https://youtu.be/4CvYIoZ60FE",
+      "plan": {
+        "story": "breakdown",
+        "guest": "french-couple",
+        "expert_topic": "maintenance-plan",
+        "segment": "service-duel",
+        "giveaway": false
+      },
+      "source_url": "https://golden-horse.ae/services/clutch-replacement/",
+      "image": "https://golden-horse.ae/wp-content/uploads/2025/03/car_clutch_replacement_5.webp",
+      "pub_date": "Sun, 29 Nov 2026 15:30:40 +0000",
+      "duration_sec": 115,
+      "bytes": 1842531
     }
   ]
 }
