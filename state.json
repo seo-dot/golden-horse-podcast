@@ -39,7 +39,8 @@
     "https://golden-horse.ae/services/immobilizer-repair/",
     "https://golden-horse.ae/services/car-electric-seat-repair/",
     "https://golden-horse.ae/services/car-frame-repair/",
-    "https://golden-horse.ae/services/clutch-replacement/"
+    "https://golden-horse.ae/services/clutch-replacement/",
+    "https://golden-horse.ae/services/power-steering-fluid-replacement/"
   ],
   "episodes": [
     {
@@ -1217,6 +1218,27 @@
       "pub_date": "Sun, 29 Nov 2026 15:30:40 +0000",
       "duration_sec": 115,
       "bytes": 1842531
+    },
+    {
+      "file": "2026-11-30-car-power-steering-fluid-replacement-in-dubai.mp3",
+      "video": "2026-11-30-car-power-steering-fluid-replacement-in-dubai.mp4",
+      "srt": "2026-11-30-car-power-steering-fluid-replacement-in-dubai.srt",
+      "title": "Power Steering Fluid Replacement Experience",
+      "description": "Car Service Podcast: a guest's experience with Car Power Steering Fluid Replacement at Golden Horse in Dubai: https://golden-horse.ae/services/power-steering-fluid-replacement/",
+      "youtube_title": "Review of Car Power Steering Fluid Replacement at Golden Horse Dubai",
+      "youtube_url": "https://youtu.be/UO0_2wps-7o",
+      "plan": {
+        "story": "warning-light",
+        "guest": "russian-expat",
+        "expert_topic": "oil-interval",
+        "segment": "care-lifehack",
+        "giveaway": false
+      },
+      "source_url": "https://golden-horse.ae/services/power-steering-fluid-replacement/",
+      "image": "https://golden-horse.ae/wp-content/uploads/2025/03/Replacing_Power_Steering_Fluid_1.webp",
+      "pub_date": "Mon, 30 Nov 2026 19:02:07 +0000",
+      "duration_sec": 99,
+      "bytes": 1589091
     }
   ]
 }
