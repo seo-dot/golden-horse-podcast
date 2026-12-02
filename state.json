@@ -40,7 +40,8 @@
     "https://golden-horse.ae/services/car-electric-seat-repair/",
     "https://golden-horse.ae/services/car-frame-repair/",
     "https://golden-horse.ae/services/clutch-replacement/",
-    "https://golden-horse.ae/services/power-steering-fluid-replacement/"
+    "https://golden-horse.ae/services/power-steering-fluid-replacement/",
+    "https://golden-horse.ae/services/check-engine-light/"
   ],
   "episodes": [
     {
@@ -1239,6 +1240,27 @@
       "pub_date": "Mon, 30 Nov 2026 19:02:07 +0000",
       "duration_sec": 99,
       "bytes": 1589091
+    },
+    {
+      "file": "2026-12-02-check-engine-light-diagnostics-in-dubai.mp3",
+      "video": "2026-12-02-check-engine-light-diagnostics-in-dubai.mp4",
+      "srt": "2026-12-02-check-engine-light-diagnostics-in-dubai.srt",
+      "title": "Check Engine Light Diagnostics Experience",
+      "description": "Car Service Podcast: a guest's experience with Check Engine Light Diagnostics at Golden Horse in Dubai: https://golden-horse.ae/services/check-engine-light/",
+      "youtube_title": "Review of Check Engine Light Diagnostics at Golden Horse Dubai",
+      "youtube_url": "https://youtu.be/5t3X22wn-lM",
+      "plan": {
+        "story": "overdue-service",
+        "guest": "nigerian-solo",
+        "expert_topic": "ac-summer",
+        "segment": "warning-sign",
+        "giveaway": true
+      },
+      "source_url": "https://golden-horse.ae/services/check-engine-light/",
+      "image": "https://golden-horse.ae/wp-content/uploads/2025/06/check_engine_light_near_me_3.webp",
+      "pub_date": "Wed, 02 Dec 2026 02:05:30 +0000",
+      "duration_sec": 101,
+      "bytes": 1622883
     }
   ]
 }
