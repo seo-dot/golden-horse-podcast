@@ -41,7 +41,8 @@
     "https://golden-horse.ae/services/car-frame-repair/",
     "https://golden-horse.ae/services/clutch-replacement/",
     "https://golden-horse.ae/services/power-steering-fluid-replacement/",
-    "https://golden-horse.ae/services/check-engine-light/"
+    "https://golden-horse.ae/services/check-engine-light/",
+    "https://golden-horse.ae/services/muffler-and-exhaust-repair/"
   ],
   "episodes": [
     {
@@ -1261,6 +1262,27 @@
       "pub_date": "Wed, 02 Dec 2026 02:05:30 +0000",
       "duration_sec": 101,
       "bytes": 1622883
+    },
+    {
+      "file": "2026-12-04-car-muffler-exhaust-repair-in-dubai.mp3",
+      "video": "2026-12-04-car-muffler-exhaust-repair-in-dubai.mp4",
+      "srt": "2026-12-04-car-muffler-exhaust-repair-in-dubai.srt",
+      "title": "Muffler & Exhaust Repair Experience",
+      "description": "Car Service Podcast: a guest's experience with Car Muffler & Exhaust Repair at Golden Horse in Dubai: https://golden-horse.ae/services/muffler-and-exhaust-repair/",
+      "youtube_title": "Review of Car Muffler & Exhaust Repair at Golden Horse Dubai",
+      "youtube_url": "https://youtu.be/AwO9Ahix3uc",
+      "plan": {
+        "story": "second-opinion",
+        "guest": "filipino-pro",
+        "expert_topic": "brakes-signs",
+        "segment": "myth-busting",
+        "giveaway": false
+      },
+      "source_url": "https://golden-horse.ae/services/muffler-and-exhaust-repair/",
+      "image": "https://golden-horse.ae/wp-content/uploads/2025/03/the_hand_of_a_mechanic_or_welder_is_fixing_a_car_exhaust_system_by_welding_the_exhaust_pipe.webp",
+      "pub_date": "Fri, 04 Dec 2026 14:43:38 +0000",
+      "duration_sec": 110,
+      "bytes": 1774947
     }
   ]
 }
