@@ -42,7 +42,8 @@
     "https://golden-horse.ae/services/clutch-replacement/",
     "https://golden-horse.ae/services/power-steering-fluid-replacement/",
     "https://golden-horse.ae/services/check-engine-light/",
-    "https://golden-horse.ae/services/muffler-and-exhaust-repair/"
+    "https://golden-horse.ae/services/muffler-and-exhaust-repair/",
+    "https://golden-horse.ae/services/coolant-leak-repair/"
   ],
   "episodes": [
     {
@@ -1283,6 +1284,27 @@
       "pub_date": "Fri, 04 Dec 2026 14:43:38 +0000",
       "duration_sec": 110,
       "bytes": 1774947
+    },
+    {
+      "file": "2026-12-05-car-coolant-leak-repair-in-dubai.mp3",
+      "video": "2026-12-05-car-coolant-leak-repair-in-dubai.mp4",
+      "srt": "2026-12-05-car-coolant-leak-repair-in-dubai.srt",
+      "title": "Coolant Leak Repair Experience",
+      "description": "Car Service Podcast: a guest's experience with Car Coolant Leak Repair at Golden Horse in Dubai: https://golden-horse.ae/services/coolant-leak-repair/",
+      "youtube_title": "Review of Car Coolant Leak Repair at Golden Horse Dubai",
+      "youtube_url": "https://youtu.be/mV-Wa_M6zJQ",
+      "plan": {
+        "story": "pre-trip",
+        "guest": "emirati-local",
+        "expert_topic": "warning-lights",
+        "segment": "service-duel",
+        "giveaway": false
+      },
+      "source_url": "https://golden-horse.ae/services/coolant-leak-repair/",
+      "image": "https://golden-horse.ae/wp-content/uploads/2025/05/Coolant_Leak_Repair_2.webp",
+      "pub_date": "Sat, 05 Dec 2026 15:33:58 +0000",
+      "duration_sec": 119,
+      "bytes": 1908195
     }
   ]
 }
