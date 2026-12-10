@@ -47,7 +47,8 @@
     "https://golden-horse.ae/services/fuel-pump-strainer-replacement/",
     "https://golden-horse.ae/services/car-oil-pump-repair/",
     "https://golden-horse.ae/services/car-recovery-service/",
-    "https://golden-horse.ae/services/fuel-pump-replacement/"
+    "https://golden-horse.ae/services/fuel-pump-replacement/",
+    "https://golden-horse.ae/services/fuel-injection-system-repair/"
   ],
   "episodes": [
     {
@@ -1393,6 +1394,27 @@
       "pub_date": "Wed, 09 Dec 2026 20:40:14 +0000",
       "duration_sec": 121,
       "bytes": 1951587
+    },
+    {
+      "file": "2026-12-10-car-fuel-injection-system-repair-in-dubai.mp3",
+      "video": "2026-12-10-car-fuel-injection-system-repair-in-dubai.mp4",
+      "srt": "2026-12-10-car-fuel-injection-system-repair-in-dubai.srt",
+      "title": "Fuel Injection Repair Experience",
+      "description": "Car Service Podcast: a guest's experience with Car Fuel Injection System Repair at Golden Horse in Dubai: https://golden-horse.ae/services/fuel-injection-system-repair/",
+      "youtube_title": "Review of Car Fuel Injection System Repair at Golden Horse Dubai",
+      "youtube_url": "https://youtu.be/l1VodCJwvyc",
+      "plan": {
+        "story": "overdue-service",
+        "guest": "american-creator",
+        "expert_topic": "oil-interval",
+        "segment": "care-lifehack",
+        "giveaway": false
+      },
+      "source_url": "https://golden-horse.ae/services/fuel-injection-system-repair/",
+      "image": "https://golden-horse.ae/wp-content/uploads/2025/04/Fuel_Injection_System_6.webp",
+      "pub_date": "Thu, 10 Dec 2026 05:03:36 +0000",
+      "duration_sec": 111,
+      "bytes": 1784931
     }
   ]
 }
