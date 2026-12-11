@@ -48,7 +48,8 @@
     "https://golden-horse.ae/services/car-oil-pump-repair/",
     "https://golden-horse.ae/services/car-recovery-service/",
     "https://golden-horse.ae/services/fuel-pump-replacement/",
-    "https://golden-horse.ae/services/fuel-injection-system-repair/"
+    "https://golden-horse.ae/services/fuel-injection-system-repair/",
+    "https://golden-horse.ae/services/camshaft-replacement/"
   ],
   "episodes": [
     {
@@ -1415,6 +1416,27 @@
       "pub_date": "Thu, 10 Dec 2026 05:03:36 +0000",
       "duration_sec": 111,
       "bytes": 1784931
+    },
+    {
+      "file": "2026-12-11-car-camshaft-replacement-in-dubai.mp3",
+      "video": "2026-12-11-car-camshaft-replacement-in-dubai.mp4",
+      "srt": "2026-12-11-car-camshaft-replacement-in-dubai.srt",
+      "title": "Camshaft Replacement Experience",
+      "description": "Car Service Podcast: a guest's experience with Car Camshaft Replacement at Golden Horse in Dubai: https://golden-horse.ae/services/camshaft-replacement/",
+      "youtube_title": "Review of Car Camshaft Replacement at Golden Horse Dubai",
+      "youtube_url": "https://youtu.be/kGhFy8pVb5E",
+      "plan": {
+        "story": "second-opinion",
+        "guest": "french-couple",
+        "expert_topic": "ac-summer",
+        "segment": "warning-sign",
+        "giveaway": false
+      },
+      "source_url": "https://golden-horse.ae/services/camshaft-replacement/",
+      "image": "https://golden-horse.ae/wp-content/uploads/2025/05/camshaft_replacement_6.webp",
+      "pub_date": "Fri, 11 Dec 2026 07:09:18 +0000",
+      "duration_sec": 123,
+      "bytes": 1970403
     }
   ]
 }
