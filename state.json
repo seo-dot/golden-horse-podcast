@@ -51,7 +51,8 @@
     "https://golden-horse.ae/services/fuel-injection-system-repair/",
     "https://golden-horse.ae/services/camshaft-replacement/",
     "https://golden-horse.ae/services/car-back-light-repair/",
-    "https://golden-horse.ae/services/trunk-lock-repair/"
+    "https://golden-horse.ae/services/trunk-lock-repair/",
+    "https://golden-horse.ae/services/central-locking-system-repair/"
   ],
   "episodes": [
     {
@@ -1481,6 +1482,27 @@
       "pub_date": "Sun, 13 Dec 2026 05:38:38 +0000",
       "duration_sec": 109,
       "bytes": 1751139
+    },
+    {
+      "file": "2026-12-15-car-central-locking-system-repair-in-dubai.mp3",
+      "video": "2026-12-15-car-central-locking-system-repair-in-dubai.mp4",
+      "srt": "2026-12-15-car-central-locking-system-repair-in-dubai.srt",
+      "title": "Central Locking Repair Experience",
+      "description": "Car Service Podcast: a guest's experience with Car Central Locking System Repair at Golden Horse in Dubai: https://golden-horse.ae/services/central-locking-system-repair/",
+      "youtube_title": "Review of Car Central Locking System Repair at Golden Horse Dubai",
+      "youtube_url": "https://youtu.be/aq02cp_uVk4",
+      "plan": {
+        "story": "used-car",
+        "guest": "filipino-pro",
+        "expert_topic": "battery-heat",
+        "segment": "care-lifehack",
+        "giveaway": false
+      },
+      "source_url": "https://golden-horse.ae/services/central-locking-system-repair/",
+      "image": "https://golden-horse.ae/wp-content/uploads/2025/04/Central-Locking-Systems-2.webp",
+      "pub_date": "Tue, 15 Dec 2026 01:25:14 +0000",
+      "duration_sec": 111,
+      "bytes": 1785699
     }
   ]
 }
