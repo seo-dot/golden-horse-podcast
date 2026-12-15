@@ -30,7 +30,7 @@ def _service():
     return build("youtube", "v3", credentials=_credentials(), cache_discovery=False)
 
 
-def upload(video_path, title, description, tags=None, srt_path=None):
+def upload(video_path, title, description, tags=None, srt_path=None, publish_slot=(0, 1)):
     """Загружает видео. Возвращает {video_id, url} или бросает исключение."""
     from googleapiclient.errors import HttpError
     from googleapiclient.http import MediaFileUpload
@@ -50,7 +50,8 @@ def upload(video_path, title, description, tags=None, srt_path=None):
     publish_at = None
     if publish_schedule.schedule_enabled(config.YOUTUBE_PRIVACY):
         try:
-            publish_at = publish_schedule.publish_at_iso(extra=title)
+            publish_at = publish_schedule.publish_at_iso(
+                extra=title, slot=publish_slot[0], slots=publish_slot[1])
         except Exception as e:
             print(f"[youtube] время публикации не выбрано ({e}) — публикую сразу")
 
