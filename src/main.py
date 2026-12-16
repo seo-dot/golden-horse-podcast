@@ -19,7 +19,7 @@ def slugify(text):
     return s[:60] or "episode"
 
 
-def run_once(state):
+def run_once(state, slot=0, slots=1):
     url = fetch_car.pick_next_url(state)
     if not url:
         print("[main] новых машин нет — все URL обработаны. Пропускаю.")
@@ -80,7 +80,8 @@ def run_once(state):
                 video_path,
                 title=script.get("youtube_title", car["title"]),
                 description=description,
-                tags=tags, srt_path=srt_path)
+                tags=tags, srt_path=srt_path,
+                publish_slot=(slot, slots))
             print(f"[main] YouTube: {youtube['url']}")
         except Exception as e:
             print(f"[main] загрузка на YouTube не удалась ({e})")
@@ -105,19 +106,22 @@ def run_once(state):
     return True
 
 
-def _has_episode_today(state):
-    """Есть ли уже выпуск за сегодняшнюю дату (по префиксу имени файла или pub_date)?"""
-    today = datetime.date.today().isoformat()
+def _episodes_today(state):
+    """Сколько выпусков уже сделано за сегодняшнюю дату (по Дубаю — той же, по которой
+    считается недельный план). Дата берётся из pub_date, у старых записей — из имени файла."""
+    today = publish_schedule.local_today()
+    n = 0
     for ep in state.get("episodes", []):
-        if str(ep.get("file", "")).startswith(today):
-            return True
         pd = ep.get("pub_date", "")
         try:
-            if pd and parsedate_to_datetime(pd).date().isoformat() == today:
-                return True
+            if pd:
+                d = parsedate_to_datetime(pd).astimezone(publish_schedule._tz()).date()
+                n += d == today
+                continue
         except (TypeError, ValueError):
             pass
-    return False
+        n += str(ep.get("file", "")).startswith(today.isoformat())
+    return n
 
 
 def _force_enabled():
@@ -137,25 +141,29 @@ def main():
 
     state = st.load()
 
-    # Защита от дублей: один выпуск в сутки. Второй cron-слот (страховка) при этом
-    # просто выйдет, если утренний уже отработал. FORCE=true (или --force) снимает защиту.
+    # Недельный план (src/publish_schedule.py): всего WEEKLY_EPISODES выпусков в неделю,
+    # часть дней по 2 выпуска, остальные по 1. Один запуск делает не больше CARS_PER_RUN
+    # выпусков и только пока дневная норма не выполнена — поэтому несколько cron-слотов
+    # в сутки (и страховочные) не создают лишнего, а второй выпуск «двойного» дня делает
+    # следующий слот. FORCE=true (ручной запуск) снимает ограничения.
     force = _force_enabled() or "--force" in sys.argv
-    if _has_episode_today(state) and not force:
-        print("[main] сегодня уже есть выпуск, пропускаю (FORCE=true для повтора).")
+    if publish_schedule.weekly_target() > 0:
+        planned = publish_schedule.episodes_planned_today()
+    else:                                  # старый режим: 1 в день, 1-2 дня в неделю пропуск
+        planned = 0 if publish_schedule.should_skip_today() else 1
+    done = _episodes_today(state)
+    print(f"[main] план на сегодня: {planned}, уже сделано: {done}")
+    if not force and done >= planned:
+        print("[main] дневная норма выполнена (или сегодня выходной по плану) — пропускаю "
+              "(FORCE=true для повтора).")
         return 0
-
-    # Естественный ритм: 1-2 дня в неделю выпуска нет (выбор детерминирован по дате,
-    # поэтому страховочный cron-слот того же дня тоже пропустит). Очередь машин от этого
-    # не страдает: pick_next_url не зависит от даты, просто выпуск уходит на следующий день.
-    # FORCE=true / ручной запуск с force снимает пропуск.
-    if publish_schedule.should_skip_today() and not force:
-        print("[main] сегодня выходной день по расписанию (случайный пропуск), пропускаю.")
-        return 0
+    slots = max(planned, done + 1)
 
     made = 0
-    for _ in range(max(1, config.CARS_PER_RUN)):
+    quota = 1 if force else min(max(1, config.CARS_PER_RUN), planned - done)
+    for _ in range(quota):
         try:
-            if run_once(state):
+            if run_once(state, slot=done + made, slots=slots):
                 made += 1
             else:
                 break

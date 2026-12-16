@@ -12,6 +12,7 @@
   PUBLISH_WINDOW=18:00-21:30  окно по местному времени
   PUBLISH_TZ=Asia/Dubai     часовой пояс окна
   RANDOM_SKIP_DAYS=false    выключить пропуск 1-2 дней в неделю (только подкасты)
+  WEEKLY_EPISODES=10        сколько выпусков в неделю (0 = старый режим «1 в день с пропусками»)
 
 Проверка без загрузки:  python -m src.publish_schedule
 """
@@ -23,6 +24,7 @@ import random
 CHANNEL = "golden-horse-podcast"
 DEFAULT_WINDOW = "19:30-23:30"
 DEFAULT_TZ = "Asia/Dubai"
+DEFAULT_WEEKLY_EPISODES = 10     # выпусков в неделю; недельный план: часть дней по 2 выпуска, остальные по 1
 SKIP_DAYS_SUPPORTED = True   # пропуск дней — только для ежедневных подкастов
 MIN_LEAD_MINUTES = 20            # publishAt всегда минимум на столько позже «сейчас»
 
@@ -73,21 +75,29 @@ def local_today(now=None):
     return now.astimezone(_tz()).date()
 
 
-def pick_publish_at(now=None, extra="", window=None, tz=None, channel=None):
+def pick_publish_at(now=None, extra="", window=None, tz=None, channel=None, slot=0, slots=1):
     """Время публикации (aware datetime в UTC): случайное в окне, строго в будущем.
 
     Берём слот на сегодняшнюю (местную) дату; если он уже прошёл или ближе
     MIN_LEAD_MINUTES — слот на следующую дату (до 3 дней вперёд).
     `extra` — доп. ключ (например, название ролика), если за запуск несколько видео.
+    slot/slots — если в этот день выходит несколько выпусков, окно делится на `slots`
+    равных частей и выпуск номер `slot` (с 0) получает случайное время в своей части,
+    поэтому два выпуска одного дня никогда не выходят одновременно.
     """
     now = (now or dt.datetime.now(dt.timezone.utc)).astimezone(dt.timezone.utc)
     tz = tz or _tz()
     start, end = window or parse_window(_env("PUBLISH_WINDOW", DEFAULT_WINDOW))
+    slots = max(1, int(slots))
+    slot = min(max(0, int(slot)), slots - 1)
+    if slots > 1:
+        part = (end - start) / slots
+        start, end = int(start + part * slot), int(start + part * (slot + 1))
     channel = channel or CHANNEL
     earliest = now + dt.timedelta(minutes=MIN_LEAD_MINUTES)
     day = now.astimezone(tz).date()
     for _ in range(4):
-        offset = _rng("publish", channel, day, extra).randrange(start * 60, end * 60)
+        offset = _rng("publish", channel, day, extra, slot).randrange(start * 60, end * 60)
         local_midnight = dt.datetime.combine(day, dt.time(0, 0), tzinfo=tz)
         cand = (local_midnight + dt.timedelta(seconds=offset)).astimezone(dt.timezone.utc)
         if cand >= earliest:
@@ -123,7 +133,53 @@ def skip_days_for_week(iso_year, iso_week, channel=None):
     return sorted(chosen)
 
 
+def weekly_target():
+    """Выпусков в неделю (WEEKLY_EPISODES, по умолчанию DEFAULT_WEEKLY_EPISODES; 0 — выключено)."""
+    v = _env("WEEKLY_EPISODES")
+    try:
+        return max(0, min(21, int(v))) if v else DEFAULT_WEEKLY_EPISODES
+    except ValueError:
+        return DEFAULT_WEEKLY_EPISODES
+
+
+def daily_plan(iso_year, iso_week, target=None, channel=None):
+    """План недели: список из 7 чисел (пн…вс) — сколько выпусков в каждый день, сумма = target.
+
+    Каждый день получает target // 7 выпусков, а оставшиеся (для 10 — три дня) получают
+    ещё по одному; такие «двойные» дни выбираются случайно по неделе и по возможности
+    не подряд. Выбор детерминирован (канал + год + неделя): перезапуск даёт тот же план."""
+    target = weekly_target() if target is None else target
+    base, extra = divmod(target, 7)
+    plan = [base] * 7
+    rng = _rng("plan", channel or CHANNEL, iso_year, iso_week)
+    days = list(range(7))
+    rng.shuffle(days)
+    chosen = []
+    for d in days:                      # сначала не соседние дни
+        if len(chosen) == extra:
+            break
+        if all(abs(d - c) > 1 for c in chosen):
+            chosen.append(d)
+    for d in days:                      # если не хватило (extra > 4) — добираем любыми
+        if len(chosen) == extra:
+            break
+        if d not in chosen:
+            chosen.append(d)
+    for d in chosen:
+        plan[d] += 1
+    return plan
+
+
+def episodes_planned_today(now=None):
+    """Сколько выпусков запланировано на сегодняшнюю (по Дубаю) дату."""
+    d = local_today(now)
+    iso = d.isocalendar()
+    return daily_plan(iso[0], iso[1])[d.weekday()]
+
+
 def should_skip_today(now=None):
+    if weekly_target() > 0:
+        return episodes_planned_today(now) == 0
     if not (SKIP_DAYS_SUPPORTED and _flag("RANDOM_SKIP_DAYS", True)):
         return False
     d = local_today(now)
@@ -138,6 +194,6 @@ if __name__ == "__main__":
     print(f"канал={CHANNEL} окно={_env('PUBLISH_WINDOW', DEFAULT_WINDOW)} tz={tz}")
     for i in range(14):
         moment = base + dt.timedelta(days=i, hours=8)  # «запуск» в 08:00 UTC
-        slot = pick_publish_at(now=moment).astimezone(tz)
-        skip = " (ПРОПУСК дня)" if should_skip_today(moment) else ""
-        print(f"{moment.date()} -> публикация {slot:%Y-%m-%d %H:%M}{skip}")
+        n = episodes_planned_today(moment) if weekly_target() > 0 else (0 if should_skip_today(moment) else 1)
+        slots = [pick_publish_at(now=moment, slot=k, slots=max(1, n)).astimezone(tz) for k in range(n)]
+        print(f"{moment.date()} -> выпусков {n}: " + ", ".join(f"{x:%H:%M}" for x in slots))

@@ -1,4 +1,5 @@
 import datetime as dt
+import os
 import unittest
 
 from src import publish_schedule as ps
@@ -74,6 +75,8 @@ class SkipDays(unittest.TestCase):
         self.assertEqual(ps.skip_days_for_week(2026, 10), ps.skip_days_for_week(2026, 10))
 
     def test_should_skip_matches_week_plan(self):
+        os.environ["WEEKLY_EPISODES"] = "0"   # старый режим «1 в день с пропусками»
+        self.addCleanup(os.environ.pop, "WEEKLY_EPISODES", None)
         if not ps.SKIP_DAYS_SUPPORTED:
             self.assertFalse(ps.should_skip_today(dt.datetime(2026, 5, 4, 8, 0, tzinfo=UTC)))
             return
@@ -82,6 +85,47 @@ class SkipDays(unittest.TestCase):
             now = dt.datetime(2026, 3, 2, 8, 0, tzinfo=UTC) + dt.timedelta(days=i)
             skipped += ps.should_skip_today(now)
         self.assertTrue(10 <= skipped <= 20, skipped)  # 10 недель по 1–2 дня
+
+
+class WeeklyPlan(unittest.TestCase):
+    def test_ten_per_week_every_week(self):
+        for week in range(1, 54):
+            plan = ps.daily_plan(2026, week, target=10)
+            self.assertEqual(len(plan), 7)
+            self.assertEqual(sum(plan), 10)
+            self.assertEqual(sorted(set(plan)), [1, 2])      # нет пропущенных дней
+            self.assertEqual(plan.count(2), 3)
+            doubles = [i for i, n in enumerate(plan) if n == 2]
+            self.assertTrue(all(b - a > 1 for a, b in zip(doubles, doubles[1:])), plan)
+
+    def test_deterministic_and_varies(self):
+        self.assertEqual(ps.daily_plan(2026, 10, target=10), ps.daily_plan(2026, 10, target=10))
+        self.assertGreater(len({tuple(ps.daily_plan(2026, w, target=10)) for w in range(1, 30)}), 5)
+
+    def test_default_is_ten_and_env_override(self):
+        os.environ.pop("WEEKLY_EPISODES", None)
+        self.assertEqual(ps.weekly_target(), 10)
+        os.environ["WEEKLY_EPISODES"] = "7"
+        self.addCleanup(os.environ.pop, "WEEKLY_EPISODES", None)
+        self.assertEqual(ps.weekly_target(), 7)
+        self.assertEqual(ps.daily_plan(2026, 5), [1] * 7)
+
+    def test_sum_over_real_dates(self):
+        os.environ.pop("WEEKLY_EPISODES", None)
+        monday = dt.datetime(2026, 12, 14, 8, 0, tzinfo=UTC)
+        total = sum(ps.episodes_planned_today(monday + dt.timedelta(days=i)) for i in range(7))
+        self.assertEqual(total, 10)
+
+    def test_two_slots_in_one_day_are_separate_halves(self):
+        start, end = ps.parse_window(ps.DEFAULT_WINDOW)
+        mid = (start + end) / 2
+        tz = ps._tz()
+        for i in range(60):
+            now = dt.datetime(2026, 1, 1, 0, 0, tzinfo=UTC) + dt.timedelta(days=i)
+            a = ps.pick_publish_at(now=now, slot=0, slots=2).astimezone(tz)
+            b = ps.pick_publish_at(now=now, slot=1, slots=2).astimezone(tz)
+            ma, mb = a.hour * 60 + a.minute, b.hour * 60 + b.minute
+            self.assertTrue(start <= ma <= mid <= mb <= end, (a, b))
 
 
 if __name__ == "__main__":
