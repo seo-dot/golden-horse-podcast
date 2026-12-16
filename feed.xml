@@ -13,7 +13,7 @@
       <link>https://seo-dot.github.io/golden-horse-podcast/feed.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 02:14:25 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:13:18 +0000</lastBuildDate>
     <itunes:author>Golden Horse</itunes:author>
     <itunes:category text="Leisure"/>
     <itunes:image href="https://seo-dot.github.io/golden-horse-podcast/assets/cover.jpg"/>
@@ -23,6 +23,15 @@
       <itunes:email>seo@mbear.ae</itunes:email>
     </itunes:owner>
     <itunes:summary>Car Service Podcast — real customer experiences at Golden Horse Car Service in Dubai: engine, AC, brakes, suspension, transmission, bodywork, detailing and more, all makes incl. luxury. Book at https://golden-horse.ae</itunes:summary>
+    <item>
+      <title>Power Steering Belt Replacement Experience</title>
+      <link>https://golden-horse.ae/services/power-steering-belt-replacement/</link>
+      <description>Car Service Podcast: a guest's experience with Car Power Steering Belt Replacement at Golden Horse in Dubai: https://golden-horse.ae/services/power-steering-belt-replacement/</description>
+      <guid isPermaLink="false">https://seo-dot.github.io/golden-horse-podcast/episodes/2026-12-16-car-power-steering-belt-replacement-in-dubai.mp3</guid>
+      <enclosure url="https://seo-dot.github.io/golden-horse-podcast/episodes/2026-12-16-car-power-steering-belt-replacement-in-dubai.mp3" length="2039139" type="audio/mpeg"/>
+      <pubDate>Wed, 16 Dec 2026 22:13:18 +0000</pubDate>
+      <itunes:duration>02:07</itunes:duration>
+    </item>
     <item>
       <title>Car Glass Repair at Golden Horse</title>
       <link>https://golden-horse.ae/services/car-glass-repair/</link>

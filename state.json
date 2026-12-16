@@ -53,7 +53,8 @@
     "https://golden-horse.ae/services/car-back-light-repair/",
     "https://golden-horse.ae/services/trunk-lock-repair/",
     "https://golden-horse.ae/services/central-locking-system-repair/",
-    "https://golden-horse.ae/services/car-glass-repair/"
+    "https://golden-horse.ae/services/car-glass-repair/",
+    "https://golden-horse.ae/services/power-steering-belt-replacement/"
   ],
   "episodes": [
     {
@@ -1525,6 +1526,27 @@
       "pub_date": "Wed, 16 Dec 2026 02:14:25 +0000",
       "duration_sec": 116,
       "bytes": 1858275
+    },
+    {
+      "file": "2026-12-16-car-power-steering-belt-replacement-in-dubai.mp3",
+      "video": "2026-12-16-car-power-steering-belt-replacement-in-dubai.mp4",
+      "srt": "2026-12-16-car-power-steering-belt-replacement-in-dubai.srt",
+      "title": "Power Steering Belt Replacement Experience",
+      "description": "Car Service Podcast: a guest's experience with Car Power Steering Belt Replacement at Golden Horse in Dubai: https://golden-horse.ae/services/power-steering-belt-replacement/",
+      "youtube_title": "Review of Car Power Steering Belt Replacement at Golden Horse Dubai",
+      "youtube_url": "https://youtu.be/-1ISkrHwvLk",
+      "plan": {
+        "story": "warning-light",
+        "guest": "uk-solo",
+        "expert_topic": "pre-purchase",
+        "segment": "myth-busting",
+        "giveaway": false
+      },
+      "source_url": "https://golden-horse.ae/services/power-steering-belt-replacement/",
+      "image": "https://golden-horse.ae/wp-content/uploads/2025/03/dismantling_the_pulley_of_the_power_steering_pump.webp",
+      "pub_date": "Wed, 16 Dec 2026 22:13:18 +0000",
+      "duration_sec": 127,
+      "bytes": 2039139
     }
   ]
 }
