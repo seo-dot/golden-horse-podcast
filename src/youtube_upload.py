@@ -6,6 +6,7 @@
 Загружает видео на тот канал, которому принадлежит refresh-токен (т.е. авторизуйся
 Google-аккаунтом, владеющим нужным каналом).
 """
+import os
 from . import config, localizations, publish_schedule
 
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload",
@@ -28,6 +29,11 @@ def _credentials():
 def _service():
     from googleapiclient.discovery import build
     return build("youtube", "v3", credentials=_credentials(), cache_discovery=False)
+
+
+def _ai_label():
+    """Ставить ли в YouTube пометку «контент создан/изменён ИИ». Выключить: YOUTUBE_AI_LABEL=false."""
+    return os.environ.get("YOUTUBE_AI_LABEL", "true").strip().lower() not in ("0", "false", "no", "off")
 
 
 def upload(video_path, title, description, tags=None, srt_path=None, publish_slot=(0, 1)):
@@ -57,6 +63,9 @@ def upload(video_path, title, description, tags=None, srt_path=None, publish_slo
 
     def _insert(privacy, when):
         status_body = {"privacyStatus": privacy, "selfDeclaredMadeForKids": False}
+        if _ai_label():
+            # Галочка «изменённый или искусственный контент» (AI-озвучка и синтетические ведущие).
+            status_body["containsSyntheticMedia"] = True
         if when:
             status_body["publishAt"] = when
         media = MediaFileUpload(video_path, mimetype="video/mp4",

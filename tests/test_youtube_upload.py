@@ -66,7 +66,7 @@ class UploadFallback(unittest.TestCase):
     def test_rejected_publish_at_falls_back_to_immediate_public(self):
         yt = FakeYT(reject_publish_at=True)
         res = self._run(yt)
-        self.assertEqual(yt.sent, [{"privacyStatus": "public", "selfDeclaredMadeForKids": False}])
+        self.assertEqual(yt.sent, [{"privacyStatus": "public", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}])
         self.assertEqual(res["publish_at"], "")
         self.assertEqual(res["video_id"], "vid123")
 
@@ -78,7 +78,7 @@ class UploadFallback(unittest.TestCase):
         for privacy in ("private", "unlisted"):
             yt = FakeYT()
             res = self._run(yt, privacy)
-            self.assertEqual(yt.sent, [{"privacyStatus": privacy, "selfDeclaredMadeForKids": False}])
+            self.assertEqual(yt.sent, [{"privacyStatus": privacy, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}])
             self.assertEqual(res["publish_at"], "")
 
     def test_kill_switch(self):
