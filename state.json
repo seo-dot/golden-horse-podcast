@@ -54,7 +54,8 @@
     "https://golden-horse.ae/services/trunk-lock-repair/",
     "https://golden-horse.ae/services/central-locking-system-repair/",
     "https://golden-horse.ae/services/car-glass-repair/",
-    "https://golden-horse.ae/services/power-steering-belt-replacement/"
+    "https://golden-horse.ae/services/power-steering-belt-replacement/",
+    "https://golden-horse.ae/services/american-car-repair/"
   ],
   "episodes": [
     {
@@ -1547,6 +1548,27 @@
       "pub_date": "Wed, 16 Dec 2026 22:13:18 +0000",
       "duration_sec": 127,
       "bytes": 2039139
+    },
+    {
+      "file": "2026-12-18-american-car-repair-in-dubai.mp3",
+      "video": "2026-12-18-american-car-repair-in-dubai.mp4",
+      "srt": "2026-12-18-american-car-repair-in-dubai.srt",
+      "title": "American Car Repair Experience",
+      "description": "Car Service Podcast: a guest's experience with American Car Repair at Golden Horse in Dubai: https://golden-horse.ae/services/american-car-repair/",
+      "youtube_title": "Review of American Car Repair at Golden Horse Dubai",
+      "youtube_url": "https://youtu.be/E4fIqlY9c_U",
+      "plan": {
+        "story": "overdue-service",
+        "guest": "german-couple",
+        "expert_topic": "maintenance-plan",
+        "segment": "service-duel",
+        "giveaway": false
+      },
+      "source_url": "https://golden-horse.ae/services/american-car-repair/",
+      "image": "https://golden-horse.ae/wp-content/uploads/2025/04/American_Car_Repair_2.webp",
+      "pub_date": "Fri, 18 Dec 2026 12:34:35 +0000",
+      "duration_sec": 133,
+      "bytes": 2135139
     }
   ]
 }
