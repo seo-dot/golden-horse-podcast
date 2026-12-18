@@ -55,7 +55,8 @@
     "https://golden-horse.ae/services/central-locking-system-repair/",
     "https://golden-horse.ae/services/car-glass-repair/",
     "https://golden-horse.ae/services/power-steering-belt-replacement/",
-    "https://golden-horse.ae/services/american-car-repair/"
+    "https://golden-horse.ae/services/american-car-repair/",
+    "https://golden-horse.ae/services/radiator-repair/"
   ],
   "episodes": [
     {
@@ -1569,6 +1570,27 @@
       "pub_date": "Fri, 18 Dec 2026 12:34:35 +0000",
       "duration_sec": 133,
       "bytes": 2135139
+    },
+    {
+      "file": "2026-12-18-car-radiator-repair-in-dubai.mp3",
+      "video": "2026-12-18-car-radiator-repair-in-dubai.mp4",
+      "srt": "2026-12-18-car-radiator-repair-in-dubai.srt",
+      "title": "Car Radiator Repair Review at Golden Horse Dubai",
+      "description": "Car Service Podcast: a guest's experience with Car Radiator Repair at Golden Horse in Dubai: https://golden-horse.ae/services/radiator-repair/",
+      "youtube_title": "Review of Car Radiator Repair at Golden Horse Dubai",
+      "youtube_url": "https://youtu.be/ojcbbYvnEAs",
+      "plan": {
+        "story": "second-opinion",
+        "guest": "indian-pro",
+        "expert_topic": "oil-interval",
+        "segment": "care-lifehack",
+        "giveaway": true
+      },
+      "source_url": "https://golden-horse.ae/services/radiator-repair/",
+      "image": "https://golden-horse.ae/wp-content/uploads/2025/03/people_use_electricity_welding_for_fix_and_solder_radiator.webp",
+      "pub_date": "Fri, 18 Dec 2026 16:27:46 +0000",
+      "duration_sec": 327,
+      "bytes": 5242083
     }
   ]
 }
