@@ -13,7 +13,7 @@
       <link>https://seo-dot.github.io/golden-horse-podcast/feed.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 11:54:51 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 12:03:46 +0000</lastBuildDate>
     <itunes:author>Golden Horse</itunes:author>
     <itunes:category text="Leisure"/>
     <itunes:image href="https://seo-dot.github.io/golden-horse-podcast/assets/cover.jpg"/>
@@ -23,6 +23,15 @@
       <itunes:email>seo@mbear.ae</itunes:email>
     </itunes:owner>
     <itunes:summary>Car Service Podcast — real customer experiences at Golden Horse Car Service in Dubai: engine, AC, brakes, suspension, transmission, bodywork, detailing and more, all makes incl. luxury. Book at https://golden-horse.ae</itunes:summary>
+    <item>
+      <title>German Car Repair in Dubai: A Porsche Owner's Story</title>
+      <link>https://golden-horse.ae/services/german-car-repair/</link>
+      <description>Car Service Podcast: a guest's experience with German Car Repair at Golden Horse in Dubai: https://golden-horse.ae/services/german-car-repair/</description>
+      <guid isPermaLink="false">https://seo-dot.github.io/golden-horse-podcast/episodes/2026-12-20-german-car-repair-in-dubai.mp3</guid>
+      <enclosure url="https://seo-dot.github.io/golden-horse-podcast/episodes/2026-12-20-german-car-repair-in-dubai.mp3" length="5299299" type="audio/mpeg"/>
+      <pubDate>Sun, 20 Dec 2026 12:03:46 +0000</pubDate>
+      <itunes:duration>05:31</itunes:duration>
+    </item>
     <item>
       <title>Car Electrics &amp; Diagnostic Experience</title>
       <link>https://golden-horse.ae/services/electric-and-diagnostic/</link>

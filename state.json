@@ -57,7 +57,8 @@
     "https://golden-horse.ae/services/power-steering-belt-replacement/",
     "https://golden-horse.ae/services/american-car-repair/",
     "https://golden-horse.ae/services/radiator-repair/",
-    "https://golden-horse.ae/services/electric-and-diagnostic/"
+    "https://golden-horse.ae/services/electric-and-diagnostic/",
+    "https://golden-horse.ae/services/german-car-repair/"
   ],
   "episodes": [
     {
@@ -1613,6 +1614,27 @@
       "pub_date": "Sat, 19 Dec 2026 11:54:51 +0000",
       "duration_sec": 107,
       "bytes": 1715811
+    },
+    {
+      "file": "2026-12-20-german-car-repair-in-dubai.mp3",
+      "video": "2026-12-20-german-car-repair-in-dubai.mp4",
+      "srt": "2026-12-20-german-car-repair-in-dubai.srt",
+      "title": "German Car Repair in Dubai: A Porsche Owner's Story",
+      "description": "Car Service Podcast: a guest's experience with German Car Repair at Golden Horse in Dubai: https://golden-horse.ae/services/german-car-repair/",
+      "youtube_title": "Review of German Car Repair at Golden Horse Dubai",
+      "youtube_url": "https://youtu.be/re-YzuIvMyQ",
+      "plan": {
+        "story": "luxury-care",
+        "guest": "american-creator",
+        "expert_topic": "brakes-signs",
+        "segment": "myth-busting",
+        "giveaway": false
+      },
+      "source_url": "https://golden-horse.ae/services/german-car-repair/",
+      "image": "https://golden-horse.ae/wp-content/uploads/2025/04/german_car_repair_5.webp",
+      "pub_date": "Sun, 20 Dec 2026 12:03:46 +0000",
+      "duration_sec": 331,
+      "bytes": 5299299
     }
   ]
 }
