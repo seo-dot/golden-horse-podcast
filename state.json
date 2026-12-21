@@ -60,7 +60,8 @@
     "https://golden-horse.ae/services/electric-and-diagnostic/",
     "https://golden-horse.ae/services/german-car-repair/",
     "https://golden-horse.ae/services/ac-repair/",
-    "https://golden-horse.ae/services/car-computer-programming/"
+    "https://golden-horse.ae/services/car-computer-programming/",
+    "https://golden-horse.ae/services/car-cooling-system-repair/"
   ],
   "episodes": [
     {
@@ -1679,6 +1680,27 @@
       "pub_date": "Mon, 21 Dec 2026 15:02:30 +0000",
       "duration_sec": 334,
       "bytes": 5347299
+    },
+    {
+      "file": "2026-12-21-car-engine-cooling-system-repair-in-dubai.mp3",
+      "video": "2026-12-21-car-engine-cooling-system-repair-in-dubai.mp4",
+      "srt": "2026-12-21-car-engine-cooling-system-repair-in-dubai.srt",
+      "title": "Cooling System Repair: Tunde's Overheating Story",
+      "description": "Car Service Podcast: a guest's experience with Car Engine Cooling System Repair at Golden Horse in Dubai: https://golden-horse.ae/services/car-cooling-system-repair/",
+      "youtube_title": "Review of Car Engine Cooling System Repair at Golden Horse Dubai",
+      "youtube_url": "https://youtu.be/oAJMSeYAPvU",
+      "plan": {
+        "story": "warning-light",
+        "guest": "nigerian-solo",
+        "expert_topic": "suspension",
+        "segment": "warning-sign",
+        "giveaway": false
+      },
+      "source_url": "https://golden-horse.ae/services/car-cooling-system-repair/",
+      "image": "https://golden-horse.ae/wp-content/uploads/2025/04/Car_Cooling_System_Repair_4.webp",
+      "pub_date": "Mon, 21 Dec 2026 19:58:48 +0000",
+      "duration_sec": 339,
+      "bytes": 5439843
     }
   ]
 }
