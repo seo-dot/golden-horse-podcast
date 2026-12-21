@@ -61,7 +61,8 @@
     "https://golden-horse.ae/services/german-car-repair/",
     "https://golden-horse.ae/services/ac-repair/",
     "https://golden-horse.ae/services/car-computer-programming/",
-    "https://golden-horse.ae/services/car-cooling-system-repair/"
+    "https://golden-horse.ae/services/car-cooling-system-repair/",
+    "https://golden-horse.ae/services/spark-plug-replacement/"
   ],
   "episodes": [
     {
@@ -1701,6 +1702,27 @@
       "pub_date": "Mon, 21 Dec 2026 19:58:48 +0000",
       "duration_sec": 339,
       "bytes": 5439843
+    },
+    {
+      "file": "2026-12-21-car-spark-plug-replacement-in-dubai.mp3",
+      "video": "2026-12-21-car-spark-plug-replacement-in-dubai.mp4",
+      "srt": "2026-12-21-car-spark-plug-replacement-in-dubai.srt",
+      "title": "Car Spark Plug Replacement at Golden Horse Dubai",
+      "description": "Car Service Podcast: a guest's experience with Car Spark Plug Replacement at Golden Horse in Dubai: https://golden-horse.ae/services/spark-plug-replacement/",
+      "youtube_title": "Review of Car Spark Plug Replacement at Golden Horse Dubai",
+      "youtube_url": "https://youtu.be/u1kRqfZNjFA",
+      "plan": {
+        "story": "overdue-service",
+        "guest": "filipino-pro",
+        "expert_topic": "pre-purchase",
+        "segment": "myth-busting",
+        "giveaway": true
+      },
+      "source_url": "https://golden-horse.ae/services/spark-plug-replacement/",
+      "image": "https://golden-horse.ae/wp-content/uploads/2025/01/replacing-car-spark-plugs-1-scaled.webp",
+      "pub_date": "Mon, 21 Dec 2026 22:11:15 +0000",
+      "duration_sec": 395,
+      "bytes": 6328035
     }
   ]
 }
