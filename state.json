@@ -62,7 +62,8 @@
     "https://golden-horse.ae/services/ac-repair/",
     "https://golden-horse.ae/services/car-computer-programming/",
     "https://golden-horse.ae/services/car-cooling-system-repair/",
-    "https://golden-horse.ae/services/spark-plug-replacement/"
+    "https://golden-horse.ae/services/spark-plug-replacement/",
+    "https://golden-horse.ae/services/brakes-repair/"
   ],
   "episodes": [
     {
@@ -1723,6 +1724,27 @@
       "pub_date": "Mon, 21 Dec 2026 22:11:15 +0000",
       "duration_sec": 395,
       "bytes": 6328035
+    },
+    {
+      "file": "2026-12-22-car-brakes-repair-in-dubai.mp3",
+      "video": "2026-12-22-car-brakes-repair-in-dubai.mp4",
+      "srt": "2026-12-22-car-brakes-repair-in-dubai.srt",
+      "title": "Car Brakes Repair at Golden Horse",
+      "description": "Car Service Podcast: a guest's experience with Car Brakes Repair at Golden Horse in Dubai: https://golden-horse.ae/services/brakes-repair/",
+      "youtube_title": "Review of Car Brakes Repair at Golden Horse Dubai",
+      "youtube_url": "https://youtu.be/c3F7oXJupBo",
+      "plan": {
+        "story": "second-opinion",
+        "guest": "emirati-local",
+        "expert_topic": "maintenance-plan",
+        "segment": "service-duel",
+        "giveaway": false
+      },
+      "source_url": "https://golden-horse.ae/services/brakes-repair/",
+      "image": "https://golden-horse.ae/wp-content/uploads/2024/10/service-brakes-repair-1.webp",
+      "pub_date": "Tue, 22 Dec 2026 20:26:18 +0000",
+      "duration_sec": 133,
+      "bytes": 2129763
     }
   ]
 }
