@@ -64,7 +64,8 @@
     "https://golden-horse.ae/services/car-cooling-system-repair/",
     "https://golden-horse.ae/services/spark-plug-replacement/",
     "https://golden-horse.ae/services/brakes-repair/",
-    "https://golden-horse.ae/services/pre-purchase-inspection/"
+    "https://golden-horse.ae/services/pre-purchase-inspection/",
+    "https://golden-horse.ae/services/oil-and-filter-change/"
   ],
   "episodes": [
     {
@@ -1767,6 +1768,27 @@
       "pub_date": "Thu, 24 Dec 2026 13:54:44 +0000",
       "duration_sec": 391,
       "bytes": 6271587
+    },
+    {
+      "file": "2026-12-24-car-oil-and-filter-change-in-dubai.mp3",
+      "video": "2026-12-24-car-oil-and-filter-change-in-dubai.mp4",
+      "srt": "2026-12-24-car-oil-and-filter-change-in-dubai.srt",
+      "title": "Oil and Filter Change in Dubai: A Guest's Story at Golden Horse",
+      "description": "Car Service Podcast: a guest's experience with Car Oil And Filter Change at Golden Horse in Dubai: https://golden-horse.ae/services/oil-and-filter-change/",
+      "youtube_title": "Review of Car Oil And Filter Change at Golden Horse Dubai",
+      "youtube_url": "https://youtu.be/nwE9ECaCv1I",
+      "plan": {
+        "story": "luxury-care",
+        "guest": "german-couple",
+        "expert_topic": "ac-summer",
+        "segment": "warning-sign",
+        "giveaway": true
+      },
+      "source_url": "https://golden-horse.ae/services/oil-and-filter-change/",
+      "image": "https://golden-horse.ae/wp-content/uploads/2025/06/oil_and_filter_change_6.webp",
+      "pub_date": "Thu, 24 Dec 2026 17:19:49 +0000",
+      "duration_sec": 183,
+      "bytes": 2944995
     }
   ]
 }

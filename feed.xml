@@ -13,7 +13,7 @@
       <link>https://seo-dot.github.io/golden-horse-podcast/feed.xml</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 13:54:44 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 17:19:49 +0000</lastBuildDate>
     <itunes:author>Golden Horse</itunes:author>
     <itunes:category text="Leisure"/>
     <itunes:image href="https://seo-dot.github.io/golden-horse-podcast/assets/cover.jpg"/>
@@ -23,6 +23,15 @@
       <itunes:email>seo@mbear.ae</itunes:email>
     </itunes:owner>
     <itunes:summary>Car Service Podcast — real customer experiences at Golden Horse Car Service in Dubai: engine, AC, brakes, suspension, transmission, bodywork, detailing and more, all makes incl. luxury. Book at https://golden-horse.ae</itunes:summary>
+    <item>
+      <title>Oil and Filter Change in Dubai: A Guest's Story at Golden Horse</title>
+      <link>https://golden-horse.ae/services/oil-and-filter-change/</link>
+      <description>Car Service Podcast: a guest's experience with Car Oil And Filter Change at Golden Horse in Dubai: https://golden-horse.ae/services/oil-and-filter-change/</description>
+      <guid isPermaLink="false">https://seo-dot.github.io/golden-horse-podcast/episodes/2026-12-24-car-oil-and-filter-change-in-dubai.mp3</guid>
+      <enclosure url="https://seo-dot.github.io/golden-horse-podcast/episodes/2026-12-24-car-oil-and-filter-change-in-dubai.mp3" length="2944995" type="audio/mpeg"/>
+      <pubDate>Thu, 24 Dec 2026 17:19:49 +0000</pubDate>
+      <itunes:duration>03:03</itunes:duration>
+    </item>
     <item>
       <title>Car Pre Purchase Inspection: Chris's Dubai Story</title>
       <link>https://golden-horse.ae/services/pre-purchase-inspection/</link>
