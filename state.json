@@ -63,7 +63,8 @@
     "https://golden-horse.ae/services/car-computer-programming/",
     "https://golden-horse.ae/services/car-cooling-system-repair/",
     "https://golden-horse.ae/services/spark-plug-replacement/",
-    "https://golden-horse.ae/services/brakes-repair/"
+    "https://golden-horse.ae/services/brakes-repair/",
+    "https://golden-horse.ae/services/pre-purchase-inspection/"
   ],
   "episodes": [
     {
@@ -1745,6 +1746,27 @@
       "pub_date": "Tue, 22 Dec 2026 20:26:18 +0000",
       "duration_sec": 133,
       "bytes": 2129763
+    },
+    {
+      "file": "2026-12-24-car-pre-purchase-inspection-in-dubai.mp3",
+      "video": "2026-12-24-car-pre-purchase-inspection-in-dubai.mp4",
+      "srt": "2026-12-24-car-pre-purchase-inspection-in-dubai.srt",
+      "title": "Car Pre Purchase Inspection: Chris's Dubai Story",
+      "description": "Car Service Podcast: a guest's experience with Car Pre Purchase Inspection at Golden Horse in Dubai: https://golden-horse.ae/services/pre-purchase-inspection/",
+      "youtube_title": "Review of Car Pre Purchase Inspection at Golden Horse Dubai",
+      "youtube_url": "https://youtu.be/1TtX0NSaeh4",
+      "plan": {
+        "story": "pre-trip",
+        "guest": "uk-solo",
+        "expert_topic": "oil-interval",
+        "segment": "care-lifehack",
+        "giveaway": false
+      },
+      "source_url": "https://golden-horse.ae/services/pre-purchase-inspection/",
+      "image": "https://golden-horse.ae/wp-content/uploads/2025/06/pre_purchase_inspection_6.webp",
+      "pub_date": "Thu, 24 Dec 2026 13:54:44 +0000",
+      "duration_sec": 391,
+      "bytes": 6271587
     }
   ]
 }
