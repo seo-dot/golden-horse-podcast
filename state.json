@@ -65,7 +65,8 @@
     "https://golden-horse.ae/services/spark-plug-replacement/",
     "https://golden-horse.ae/services/brakes-repair/",
     "https://golden-horse.ae/services/pre-purchase-inspection/",
-    "https://golden-horse.ae/services/oil-and-filter-change/"
+    "https://golden-horse.ae/services/oil-and-filter-change/",
+    "https://golden-horse.ae/services/japan-car-repair/"
   ],
   "episodes": [
     {
@@ -1789,6 +1790,27 @@
       "pub_date": "Thu, 24 Dec 2026 17:19:49 +0000",
       "duration_sec": 183,
       "bytes": 2944995
+    },
+    {
+      "file": "2026-12-25-japan-car-repair-in-dubai.mp3",
+      "video": "2026-12-25-japan-car-repair-in-dubai.mp4",
+      "srt": "2026-12-25-japan-car-repair-in-dubai.srt",
+      "title": "Japan Car Repair in Dubai: A Real Guest Story",
+      "description": "Car Service Podcast: a guest's experience with Japan Car Repair at Golden Horse in Dubai: https://golden-horse.ae/services/japan-car-repair/",
+      "youtube_title": "Review of Japan Car Repair at Golden Horse Dubai",
+      "youtube_url": "https://youtu.be/pK-eOyhYTbY",
+      "plan": {
+        "story": "used-car",
+        "guest": "indian-pro",
+        "expert_topic": "brakes-signs",
+        "segment": "myth-busting",
+        "giveaway": false
+      },
+      "source_url": "https://golden-horse.ae/services/japan-car-repair/",
+      "image": "https://golden-horse.ae/wp-content/uploads/2025/05/Japan_Car_Repair_6.webp",
+      "pub_date": "Fri, 25 Dec 2026 13:39:26 +0000",
+      "duration_sec": 286,
+      "bytes": 4584291
     }
   ]
 }
