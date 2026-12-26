@@ -66,7 +66,8 @@
     "https://golden-horse.ae/services/brakes-repair/",
     "https://golden-horse.ae/services/pre-purchase-inspection/",
     "https://golden-horse.ae/services/oil-and-filter-change/",
-    "https://golden-horse.ae/services/japan-car-repair/"
+    "https://golden-horse.ae/services/japan-car-repair/",
+    "https://golden-horse.ae/services/hybrid-car-repair/"
   ],
   "episodes": [
     {
@@ -1811,6 +1812,27 @@
       "pub_date": "Fri, 25 Dec 2026 13:39:26 +0000",
       "duration_sec": 286,
       "bytes": 4584291
+    },
+    {
+      "file": "2026-12-26-hybrid-car-repair-in-dubai.mp3",
+      "video": "2026-12-26-hybrid-car-repair-in-dubai.mp4",
+      "srt": "2026-12-26-hybrid-car-repair-in-dubai.srt",
+      "title": "Hybrid Car Repair: Saudi Guest Story at Golden Horse",
+      "description": "Car Service Podcast: a guest's experience with Hybrid Car Repair at Golden Horse in Dubai: https://golden-horse.ae/services/hybrid-car-repair/",
+      "youtube_title": "Review of Hybrid Car Repair at Golden Horse Dubai",
+      "youtube_url": "https://youtu.be/kf8EvzStIgA",
+      "plan": {
+        "story": "breakdown",
+        "guest": "saudi-local",
+        "expert_topic": "warning-lights",
+        "segment": "service-duel",
+        "giveaway": false
+      },
+      "source_url": "https://golden-horse.ae/services/hybrid-car-repair/",
+      "image": "https://golden-horse.ae/wp-content/uploads/2025/05/Hybrid_Car_Repair_2.webp",
+      "pub_date": "Sat, 26 Dec 2026 12:59:49 +0000",
+      "duration_sec": 409,
+      "bytes": 6546147
     }
   ]
 }
