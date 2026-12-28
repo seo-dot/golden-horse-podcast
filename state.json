@@ -69,7 +69,8 @@
     "https://golden-horse.ae/services/japan-car-repair/",
     "https://golden-horse.ae/services/hybrid-car-repair/",
     "https://golden-horse.ae/services/power-steering-rack-replacement/",
-    "https://golden-horse.ae/services/car-fender-repair/"
+    "https://golden-horse.ae/services/car-fender-repair/",
+    "https://golden-horse.ae/services/collision-repair/"
   ],
   "episodes": [
     {
@@ -1877,6 +1878,27 @@
       "pub_date": "Sun, 27 Dec 2026 17:15:21 +0000",
       "duration_sec": 271,
       "bytes": 4344675
+    },
+    {
+      "file": "2026-12-28-car-collision-repair-in-dubai.mp3",
+      "video": "2026-12-28-car-collision-repair-in-dubai.mp4",
+      "srt": "2026-12-28-car-collision-repair-in-dubai.srt",
+      "title": "Car Collision Repair: A Second Opinion at Golden Horse",
+      "description": "Car Service Podcast: a guest's experience with Car Collision Repair at Golden Horse in Dubai: https://golden-horse.ae/services/collision-repair/",
+      "youtube_title": "Review of Car Collision Repair at Golden Horse Dubai",
+      "youtube_url": "https://youtu.be/xeImLVlPhb0",
+      "plan": {
+        "story": "second-opinion",
+        "guest": "russian-expat",
+        "expert_topic": "pre-purchase",
+        "segment": "myth-busting",
+        "giveaway": false
+      },
+      "source_url": "https://golden-horse.ae/services/collision-repair/",
+      "image": "https://golden-horse.ae/wp-content/uploads/2025/03/a_man_who_sanding_with_a_grinder_and_prepares_the_paint_for_the_car_in_a_car_service.webp",
+      "pub_date": "Mon, 28 Dec 2026 16:23:29 +0000",
+      "duration_sec": 179,
+      "bytes": 2874339
     }
   ]
 }
