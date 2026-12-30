@@ -73,7 +73,8 @@
     "https://golden-horse.ae/services/collision-repair/",
     "https://golden-horse.ae/services/brake-pad-replacement/",
     "https://golden-horse.ae/services/sensor-repair/",
-    "https://golden-horse.ae/services/car-body-repair/"
+    "https://golden-horse.ae/services/car-body-repair/",
+    "https://golden-horse.ae/services/scratch-repair/"
   ],
   "episodes": [
     {
@@ -1965,6 +1966,27 @@
       "pub_date": "Tue, 29 Dec 2026 21:11:50 +0000",
       "duration_sec": 91,
       "bytes": 1459299
+    },
+    {
+      "file": "2026-12-30-car-scratch-repair-in-dubai.mp3",
+      "video": "2026-12-30-car-scratch-repair-in-dubai.mp4",
+      "srt": "2026-12-30-car-scratch-repair-in-dubai.srt",
+      "title": "Car Scratch Repair Experience at Golden Horse",
+      "description": "Car Service Podcast: a guest's experience with Car Scratch Repair at Golden Horse in Dubai: https://golden-horse.ae/services/scratch-repair/",
+      "youtube_title": "Review of Car Scratch Repair at Golden Horse Dubai",
+      "youtube_url": "https://youtu.be/FdU6AMA_QoM",
+      "plan": {
+        "story": "breakdown",
+        "guest": "uk-solo",
+        "expert_topic": "brakes-signs",
+        "segment": "myth-busting",
+        "giveaway": true
+      },
+      "source_url": "https://golden-horse.ae/services/scratch-repair/",
+      "image": "https://golden-horse.ae/wp-content/uploads/2025/03/confident_auto_mechanic_man_using_brush_for_painting_a_car_applying_paint_of_black_representative_automobile_after_scratching.webp",
+      "pub_date": "Wed, 30 Dec 2026 20:46:55 +0000",
+      "duration_sec": 159,
+      "bytes": 2550243
     }
   ]
 }
