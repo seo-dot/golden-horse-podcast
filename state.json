@@ -76,7 +76,8 @@
     "https://golden-horse.ae/services/car-body-repair/",
     "https://golden-horse.ae/services/scratch-repair/",
     "https://golden-horse.ae/services/car-wrapping/",
-    "https://golden-horse.ae/services/paint-protection-film/"
+    "https://golden-horse.ae/services/paint-protection-film/",
+    "https://golden-horse.ae/services/car-window-tinting/"
   ],
   "episodes": [
     {
@@ -2031,6 +2032,27 @@
       "pub_date": "Thu, 31 Dec 2026 20:58:29 +0000",
       "duration_sec": 284,
       "bytes": 4555491
+    },
+    {
+      "file": "2027-01-01-car-window-tinting-in-dubai.mp3",
+      "video": "2027-01-01-car-window-tinting-in-dubai.mp4",
+      "srt": "2027-01-01-car-window-tinting-in-dubai.srt",
+      "title": "Car Window Tinting Experience at Golden Horse",
+      "description": "Car Service Podcast: a guest's experience with Car Window Tinting at Golden Horse in Dubai: https://golden-horse.ae/services/car-window-tinting/",
+      "youtube_title": "Review of Car Window Tinting at Golden Horse Dubai",
+      "youtube_url": "https://youtu.be/_J2RkB8iMnI",
+      "plan": {
+        "story": "second-opinion",
+        "guest": "saudi-local",
+        "expert_topic": "suspension",
+        "segment": "warning-sign",
+        "giveaway": true
+      },
+      "source_url": "https://golden-horse.ae/services/car-window-tinting/",
+      "image": "https://golden-horse.ae/wp-content/uploads/2026/03/window_tinting_6.webp",
+      "pub_date": "Fri, 01 Jan 2027 21:21:05 +0000",
+      "duration_sec": 166,
+      "bytes": 2659683
     }
   ]
 }
